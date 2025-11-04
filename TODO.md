@@ -1,6 +1,6 @@
 - [x] Create README.md with project title
 - [x] Initialize git repository
-- [ ] Add all project files to staging
+- [x] Add all project files to staging
 - [ ] Commit with message "first commit"
 - [ ] Rename branch to main
 - [ ] Add remote origin
